@@ -1,0 +1,21 @@
+# Private reference materials & slides from other tools
+*.pdf
+*.pptx
+elec_conf/
+
+# Local CMS & dev server (keep offline)
+cms.html
+cms.css
+cms.js
+server.py
+start_cms.bat
+auth-config.php
+
+# Generated Moodle SCORM exports (rebuilt on demand via scripts/export_scorm.py)
+exports/
+
+# System / Python cache
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

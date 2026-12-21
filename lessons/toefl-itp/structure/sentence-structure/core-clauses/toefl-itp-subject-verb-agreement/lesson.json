@@ -1,0 +1,98 @@
+{
+  "id": "toefl-itp-subject-verb-agreement",
+  "slug": "toefl-itp-subject-verb-agreement",
+  "status": "published",
+  "board": "toefl-itp",
+  "qualification": "structure",
+  "subject": "Sentence Structure",
+  "topic": "Core Clauses & Agreement",
+  "title": "Subject–Verb Agreement Traps",
+  "deliveryMode": "package",
+  "hasJs": false,
+  "hasCss": false,
+  "smartObjective": "Identify the true grammatical subject in complex TOEFL ITP sentences and choose the matching verb form with at least 85% accuracy.",
+  "indicators": [
+    {
+      "text": "Strip away prepositional phrases and appositives to locate the true subject.",
+      "slide": 0
+    },
+    {
+      "text": "Distinguish singular and plural subjects in inverted and collective-noun structures.",
+      "slide": 1
+    },
+    {
+      "text": "Classify tricky TOEFL ITP subject phrases into singular vs. plural verb agreement.",
+      "slide": 2
+    },
+    {
+      "text": "Solve timed TOEFL ITP Structure & Written Expression exam-style questions.",
+      "slide": 3
+    }
+  ],
+  "slides": [
+    {
+      "id": "sva-prepositional-traps",
+      "title": "Prepositional Phrase & Appositive Traps"
+    },
+    {
+      "id": "sva-high-frequency-rules",
+      "title": "High-Frequency TOEFL ITP Agreement Rules"
+    },
+    {
+      "id": "sva-sorter",
+      "title": "Sort Tricky Subject Phrases",
+      "classifierChoices": [
+        { "id": "singular", "label": "Singular Verb (is / has / does)" },
+        { "id": "plural", "label": "Plural Verb (are / have / do)" },
+        { "id": "context", "label": "Depends on Object of 'of'" }
+      ],
+      "classifierItems": [
+        { "text": "Each of the marine biologists", "answer": "singular" },
+        { "text": "The number of coastal wetlands", "answer": "singular" },
+        { "text": "A number of ancient manuscripts", "answer": "plural" },
+        { "text": "Both the professor and her assistants", "answer": "plural" },
+        { "text": "Half of the research data", "answer": "context" },
+        { "text": "All of the laboratory instruments", "answer": "context" },
+        { "text": "The discovery of three distant exoplanets", "answer": "singular" },
+        { "text": "Several species of migratory birds", "answer": "plural" },
+        { "text": "Most of the lecture notes", "answer": "context" }
+      ]
+    },
+    {
+      "id": "sva-exam-mcq",
+      "title": "TOEFL ITP Exam Practice",
+      "quizBank": [
+        {
+          "q": "The collection of rare botanical specimens from the Amazon basin _____ carefully catalogued at the university museum.",
+          "options": ["are", "is", "were", "have been"],
+          "answer": 1,
+          "explain": "Strip away the prepositional phrases ('of rare botanical specimens' and 'from the Amazon basin'). The true subject is singular 'The collection', which takes singular 'is'."
+        },
+        {
+          "q": "A number of newly excavated Roman coins _____ an unusual inscription on the reverse side.",
+          "options": ["bears", "has borne", "bear", "is bearing"],
+          "answer": 2,
+          "explain": "'A number of + plural noun' means 'several/many' and takes a plural verb ('bear'). Contrast with 'The number of', which is singular."
+        },
+        {
+          "q": "Behind the main observatory _____ two smaller telescopes used for tracking near-Earth asteroids.",
+          "options": ["stands", "is standing", "has stood", "stand"],
+          "answer": 3,
+          "explain": "A place expression ('Behind the main observatory') at the start triggers subject–verb inversion. The true subject follows the verb: plural 'two smaller telescopes' → 'stand'."
+        },
+        {
+          "q": "Neither the keynote speakers nor the conference organizer _____ notified about the sudden venue change.",
+          "options": ["was", "were", "have been", "are"],
+          "answer": 0,
+          "explain": "With 'neither ... nor ...', the verb agrees with the subject closer to it. Here 'the conference organizer' is singular → 'was'."
+        },
+        {
+          "q": "Almost forty percent of the region's freshwater supply _____ from seasonal glacial meltwater.",
+          "options": ["originate", "originates", "are originating", "have originated"],
+          "answer": 1,
+          "explain": "With percentages and fractions ('forty percent of ...'), look at the noun after 'of'. 'Freshwater supply' is uncountable/singular → 'originates'."
+        }
+      ]
+    }
+  ]
+}
