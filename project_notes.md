@@ -7,6 +7,7 @@
 ## Current handoff
 
 - 2026-12-21 · Antigravity · **Idle**
+- Added modular lesson **Testing Point 1: Subjects & Verbs** (`lessons/toefl-itp/structure/sentence-structure/core-clauses/toefl-itp-tp1-subjects-and-verbs/`) from `lesson-sources/1_subjectverb.doc` (7 slides: 4 valid subject structures, prepositional phrase & appositive traps, complete verbs vs. present/past participles, one-clause rule, custom Exercise 1 Subject/Verb Spotter Lab, Exercise 2 clause-completeness sorter + flashcards, and 12-question TOEFL ITP Structure & Written Expression exam drill). Synced `data/site-data.json` ↔ `data/site-data.js`, bumped `?v=20261221b` in `index.html`, and passed `python scripts/validate_catalog.py`.
 - Bootstrapped the standalone **MyInspiraNotes English & Exam Prep** repository from the `HTML5Presentation` modular v2 shell.
 - Configured all **6 Exam Preparation & Teacher English programs** across `index.html`, `app.js` (`STORAGE_KEY = 'myin_english_cms_data_v1'`), `data/site-data.json`, `data/site-data.js`, `cms.html`, `cms.js`, and `server.py`:
   1. **TOEFL ITP** (Listening Comprehension, Structure & Written Expression, Reading Comprehension)

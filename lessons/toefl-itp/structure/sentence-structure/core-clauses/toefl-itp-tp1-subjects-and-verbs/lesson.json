@@ -1,0 +1,196 @@
+{
+  "id": "toefl-itp-tp1-subjects-and-verbs",
+  "slug": "toefl-itp-tp1-subjects-and-verbs",
+  "status": "published",
+  "board": "toefl-itp",
+  "qualification": "structure",
+  "subject": "Sentence Structure",
+  "topic": "Core Clauses & Agreement",
+  "title": "Testing Point 1: Subjects & Verbs",
+  "deliveryMode": "package",
+  "hasJs": true,
+  "hasCss": true,
+  "smartObjective": "Identify valid grammatical subjects and complete verbs in TOEFL ITP Section 2 sentences—filtering out prepositional phrases, appositives, participles, and duplicated elements—with at least 85% accuracy.",
+  "indicators": [
+    {
+      "text": "Recognize the 4 noun structures that can function as the subject of an English clause.",
+      "slide": 0
+    },
+    {
+      "text": "Eliminate prepositional phrases and appositives so they are never mistaken for subjects.",
+      "slide": 1
+    },
+    {
+      "text": "Distinguish complete verb forms from standalone present (-ing) and past (-ed/V3) participles.",
+      "slide": 2
+    },
+    {
+      "text": "Apply the One-Clause Rule (1 Subject + 1 Verb) to spot repeated subjects or unlinked verbs.",
+      "slide": 3
+    },
+    {
+      "text": "Locate true subjects and verbs interactively in complex TOEFL ITP sentences.",
+      "slide": 4
+    },
+    {
+      "text": "Classify clauses as complete, missing an element, or containing a repeated element.",
+      "slide": 5
+    },
+    {
+      "text": "Solve 12 TOEFL ITP Structure and Written Expression exam-style questions.",
+      "slide": 6
+    }
+  ],
+  "slides": [
+    {
+      "id": "tp1-subjects",
+      "title": "What Can Be the Subject of a Sentence?"
+    },
+    {
+      "id": "tp1-traps",
+      "title": "Beware of Prepositional Phrases & Appositives"
+    },
+    {
+      "id": "tp1-verbs-participles",
+      "title": "Complete Verbs vs. Participles (-ing / -ed)"
+    },
+    {
+      "id": "tp1-one-clause",
+      "title": "Golden Rule: One Clause = 1 Subject + 1 Verb"
+    },
+    {
+      "id": "tp1-spotter-lab",
+      "title": "Interactive Lab: Spot the Subject & Verb"
+    },
+    {
+      "id": "tp1-classifier",
+      "title": "Practice: Complete (✓), Missing (−), or Repeated (+)?" ,
+      "classifierChoices": [
+        { "id": "complete", "label": "✓ Complete & Correct" },
+        { "id": "omitted", "label": "− Missing S or V" },
+        { "id": "repeated", "label": "+ Repeated S or Extra V" }
+      ],
+      "classifierItems": [
+        { "text": "Running it is good exercise.", "answer": "repeated" },
+        { "text": "The girl wearing a large hat.", "answer": "omitted" },
+        { "text": "On her lunch hour went to a nearby store.", "answer": "omitted" },
+        { "text": "Many vegetables such as tomatoes and lettuce in south Texas.", "answer": "omitted" },
+        { "text": "Tonight's supper, leftovers from last night, did not taste better.", "answer": "complete" },
+        { "text": "The students are completing the course will graduate in June.", "answer": "repeated" },
+        { "text": "Those applicants returning their forms early have top priority.", "answer": "complete" },
+        { "text": "The papers being delivered at 4:00 will contain the announcement.", "answer": "complete" },
+        { "text": "With a sudden jerk of his hand threw the ball across the field.", "answer": "omitted" }
+      ],
+      "flashcards": [
+        {
+          "term": "4 Valid Subject Forms",
+          "def": "Noun / Pronoun, Gerund (V-ing), Infinitive (to + V), and Noun Clause (That / What / Whatever...).",
+          "example": "Watching good movies / To be number one / Whatever she says makes me happy."
+        },
+        {
+          "term": "Prepositional Phrase Trap",
+          "def": "Preposition (in, on, of, at, by, for, with, from) + Noun. It can NEVER be the subject of a clause.",
+          "example": "✗ On Sundays goes to the beach. → ✓ On Sundays, he goes to the beach."
+        },
+        {
+          "term": "Appositive Trap",
+          "def": "A noun phrase renaming another noun, usually set off by commas. It can NEVER replace the subject.",
+          "example": "George, my friend, got an A. ('my friend' is an appositive; 'George' is the subject.)"
+        },
+        {
+          "term": "Present Participle (V-ing)",
+          "def": "Functions as a VERB only with a form of BE (am/is/are/was/were/be/been/being). Alone, it is an adjective.",
+          "example": "✓ The boy IS waiting for me. (verb) | ✓ The boy waiting for me IS my friend. (adjective + verb)"
+        },
+        {
+          "term": "Past Participle (V-ed / V3)",
+          "def": "Functions as a VERB only with HAVE (active) or BE (passive). Alone, it is an adjective.",
+          "example": "✓ Eliza HAS written the letter. | ✓ The letter written by Eliza HAS been posted."
+        },
+        {
+          "term": "One-Clause Rule",
+          "def": "One clause allows only 1 Subject and 1 Verb (unless joined by a connector like 'and'). Avoid double subjects or unlinked verbs.",
+          "example": "✗ Phyllis Wheatley she wrote books. | ✗ She wrote books published them."
+        }
+      ]
+    },
+    {
+      "id": "tp1-exam-mcq",
+      "title": "TOEFL ITP Exam Practice (Structure & Written Expression)",
+      "quizBank": [
+        {
+          "q": "[Structure] _________ Biloxi received its name from a Sioux word meaning \"first people.\"",
+          "options": ["The city of", "Located in", "It is in", "The tour included"],
+          "answer": 0,
+          "explain": "The sentence already has a main verb ('received'), so it needs a subject. 'The city of Biloxi' supplies the subject ('The city') plus a prepositional phrase ('of Biloxi'). (B) is a participle phrase, (C) and (D) add an unwanted extra verb."
+        },
+        {
+          "q": "[Structure] _________ are the most poisonous fish in the world.",
+          "options": ["There are stonefish", "That are stonefish", "They are the stonefish", "Stonefish"],
+          "answer": 3,
+          "explain": "The verb 'are' is already present, so the clause only needs a plural subject: 'Stonefish'. Choices (A), (B), and (C) all introduce an extra verb ('are')."
+        },
+        {
+          "q": "[Structure] Blood in vessels just under the nasal lining _________ up its heat to warm the air.",
+          "options": ["gives", "it gives", "giving", "is given"],
+          "answer": 0,
+          "explain": "Cross out the prepositional phrases ('in vessels' and 'under the nasal lining'). The singular subject is 'Blood', which needs an active verb: 'gives'. (B) repeats the subject ('it'), (C) is a bare V-ing participle, and (D) is passive."
+        },
+        {
+          "q": "[Structure] Early ________ toes instead of hooves on their feet.",
+          "options": ["horses", "had horses", "horses had", "horses having"],
+          "answer": 2,
+          "explain": "The sentence is missing both its subject and its verb. 'horses had' completes the clause ('Early horses' = subject, 'had' = verb). (A) lacks a verb, (B) reverses word order, and (D) uses a bare participle 'having'."
+        },
+        {
+          "q": "[Structure] Henry Adams, born in Boston, _________ famous as a historian and novelist.",
+          "options": ["became", "and became", "he was", "and he became"],
+          "answer": 0,
+          "explain": "The subject is 'Henry Adams' ('born in Boston' is a participial modifier between commas). The clause only needs a main verb: 'became'. (B) and (D) add an unnecessary 'and'; (C) repeats the subject ('he')."
+        },
+        {
+          "q": "[Structure] The irregular coastline of _______ a succession of bays and inlets, with the hook of the Cape Cod peninsula in the southeast.",
+          "options": ["Massachusetts", "Massachusetts is", "Massachusetts it is", "Massachusetts on"],
+          "answer": 1,
+          "explain": "The subject is 'The irregular coastline', followed by the preposition 'of'. We need the object of 'of' ('Massachusetts') AND the main verb ('is'). (A) and (D) have no verb; (C) repeats the subject ('it')."
+        },
+        {
+          "q": "[Structure] Thomas Jefferson, _______ a personally designed and constructed lap-top desk, wrote the Declaration of Independence in the summer of 1776.",
+          "options": ["he used", "had used", "the use of", "using"],
+          "answer": 3,
+          "explain": "The clause already has a subject ('Thomas Jefferson') and a main verb ('wrote'). Between the commas we need a modifier—not another subject or verb. The present participle 'using' correctly functions as an adjective modifier."
+        },
+        {
+          "q": "[Structure] American actress and director Margaret Webster _______ for her production of Shakespeare plays.",
+          "options": ["she famous", "famous as she became", "becoming famous", "became famous"],
+          "answer": 3,
+          "explain": "The subject is 'Margaret Webster' (with 'American actress and director' describing her). We need a complete main verb: 'became famous'. (A) repeats the subject without a verb, (C) is a bare participle 'becoming'."
+        },
+        {
+          "q": "[Structure] _______ gas tanks connected to welding equipment, one full of oxygen and the other full of acetylene.",
+          "options": ["It is two", "Of the two", "There are two", "Two"],
+          "answer": 2,
+          "explain": "'connected to welding equipment' is a past-participle modifier (no 'be'/'have'), so the sentence has NO main verb yet. 'There are two' supplies the needed verb structure ('are') for the plural noun 'gas tanks'."
+        },
+        {
+          "q": "[Structure] On November 19, 1863, Abraham Lincoln, speaking from notes on an old _______ the famous Gettysburg Address in only two minutes time.",
+          "options": ["gave the envelope", "envelope giving", "envelope, gave", "gift an envelope"],
+          "answer": 2,
+          "explain": "The subject is 'Abraham Lincoln', followed by a participial modifier ('speaking from notes on an old envelope') that must close with a comma before the main verb 'gave'. Thus 'envelope, gave' completes both the modifier and the main verb."
+        },
+        {
+          "q": "[Written Expression — Find the error] Borax, generally [A] found in the desert, [B] being useful [C] as a water softener in the [D] laundry industry.",
+          "options": ["(A) found", "(B) being", "(C) as a", "(D) laundry"],
+          "answer": 1,
+          "explain": "'Borax' is the subject and 'generally found in the desert' is a participial modifier. The clause has no complete verb because bare 'being' (V-ing without 'be') cannot function as a main verb. Change (B) 'being' to 'is'."
+        },
+        {
+          "q": "[Written Expression — Find the error] Boston, [A] the hub of [B] historic New England, [C] it is the capital of Massachusetts and the [D] largest city in the area.",
+          "options": ["(A) the hub", "(B) historic", "(C) it is", "(D) largest"],
+          "answer": 2,
+          "explain": "'Boston' is the subject and 'the hub of historic New England' is an appositive between commas. Adding 'it' in (C) 'it is' illegally repeats the subject. Change 'it is' to 'is'."
+        }
+      ]
+    }
+  ]
+}

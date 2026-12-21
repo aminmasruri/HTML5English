@@ -1,6 +1,9 @@
 # Private reference materials & slides from other tools
 *.pdf
 *.pptx
+*.doc
+*.docx
+lesson-sources/
 elec_conf/
 
 # Local CMS & dev server (keep offline)

@@ -79,5 +79,6 @@ Register a lightweight catalog stub in `data/site-data.json`, sync `data/site-da
 
 - **Cache-busting:** Whenever `styles.css`, `app.js`, or `data/site-data.js` changes, bump the `?v=YYYYMMDDx` query parameter in `index.html`.
 - **Data store sync:** Always keep `data/site-data.json` and `data/site-data.js` strictly in sync (`python scripts/validate_catalog.py` verifies this).
-- **Offline / Private files (never force-add to Git):** `*.pdf`, `*.pptx`, `cms.html`, `cms.css`, `cms.js`, `server.py`, `start_cms.bat`, `auth-config.php`, `exports/`, `__pycache__/`.
+- **Offline / Private files (never force-add to Git):** `*.pdf`, `*.pptx`, `*.doc`, `*.docx`, `lesson-sources/`, `cms.html`, `cms.css`, `cms.js`, `server.py`, `start_cms.bat`, `auth-config.php`, `exports/`, `__pycache__/`.
 - **Git & Multi-Tool Hygiene:** Run `git status` before and after edits, keep `project_notes.md` current, and never edit files with two AI tools simultaneously.
+- **Always Push to GitHub:** After completing and validating changes (`python scripts/validate_catalog.py`), always stage, commit, and push updates to the `origin` GitHub repository on `main`.
